@@ -28,8 +28,8 @@ author_profile: true
 
 <h2 class="service-heading">Reviewing</h2>
 
-* [CHI](https://chi2027.acm.org/) (2027)
-* [ML4H](https://ml4h.ahli.cc/) (2026)
+* 2027: [CHI](https://chi2027.acm.org/), [Web Conference](https://www2027.thewebconf.org/)
+* 2026: [ML4H](https://ml4h.ahli.cc/)
 
 <h2 class="service-heading">Community Engagement</h2>
 
